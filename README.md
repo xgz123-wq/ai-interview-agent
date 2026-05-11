@@ -310,3 +310,72 @@ npm run dev
 
 
 ---
+
+### 系统截图
+1.Rag题库准备,导入面试题目并向量化
+<img width="1910" height="925" alt="2 向量化" src="https://github.com/user-attachments/assets/29b6dc4e-23ef-43ce-9fab-62fd88c5a0a6" />
+
+<img width="1910" height="925" alt="1 导入题目" src="https://github.com/user-attachments/assets/e3625ef8-4f79-4300-8848-9b37d51b41e0" />
+
+2.Rag知识库准备,上传知识文档并向量化
+<img width="1910" height="925" alt="4 知识库上传与向量化" src="https://github.com/user-attachments/assets/39f24e81-5c52-410d-97bd-d4c534778f03" />
+
+<img width="1910" height="925" alt="3 知识库" src="https://github.com/user-attachments/assets/c0582c25-a833-4107-af30-916b5a916227" />
+
+3.岗位模板(Agent将会参考岗位模板进行岗位匹配,增强匹配效果)
+
+<img width="1910" height="925" alt="5 岗位模板" src="https://github.com/user-attachments/assets/a913c109-2f30-44b4-8001-1380329ace1e" />
+
+4.简历上传
+
+
+<img width="1910" height="925" alt="6 简历上传" src="https://github.com/user-attachments/assets/7ed998f7-ccae-4805-bcb3-8f966d184d63" />
+
+
+### 两种面试途径，一个是简历解析完毕后直接启动面试，另一个是让Agent进行岗位匹配，启动面试，针对性更强
+
+### 启动面试途径1,直接开始
+
+1.解析完成后，点击开始面试
+<img width="689" height="1211" alt="8 解析结果" src="https://github.com/user-attachments/assets/7e4ca082-61c8-4c99-aa71-18f56a45bbc5" />
+
+2.开始面试
+<img width="2552" height="1316" alt="9 开始面试" src="https://github.com/user-attachments/assets/25eb8b95-6481-43f8-91ee-2e81c1812e06" />
+
+3.面试场景(题目来源于Rag题库)
+<img width="2552" height="1316" alt="10 面试场景" src="https://github.com/user-attachments/assets/eba566a4-cca0-4f1f-a8cd-2e260ae59f4c" />
+
+4.面试报告生成
+<img width="2552" height="1316" alt="11 生成报告" src="https://github.com/user-attachments/assets/201f027c-10e7-4d60-9da4-b4c1e9b50147" />
+
+
+
+### 启动面试途径2,通过Agent启动
+
+1.Agent读取已经解析好的简历，重新构建更精细的候选人画像，从而精准匹配后台预先准备好的岗位模板
+
+<img width="2552" height="1316" alt="12 Agent匹配" src="https://github.com/user-attachments/assets/61c457b3-cd40-4e17-8ff0-7585e45d0108" />
+
+2.候选人画像汇总与建议，以及岗位匹配结果
+<img width="2552" height="1316" alt="13 匹配结果1" src="https://github.com/user-attachments/assets/3f093e0d-a834-4a85-9e5c-d663749f5169" />
+
+<img width="2552" height="1316" alt="14 匹配结果2" src="https://github.com/user-attachments/assets/3e45ae29-54fd-41da-ad40-69c776c0f86e" />
+
+<img width="2552" height="1316" alt="15 匹配结果3" src="https://github.com/user-attachments/assets/8ea95bd4-9408-4cf8-a036-bfe28c857359" />
+
+
+3.进入面试(Agent调用面试功能)
+
+<img width="2552" height="1316" alt="16 启动并进入面试" src="https://github.com/user-attachments/assets/697d3683-e85e-49df-81ee-d375fbc17b78" />
+
+4.面试记录
+
+<img width="2552" height="1316" alt="17 面试记录" src="https://github.com/user-attachments/assets/0bc91b00-196c-4d65-ba5e-591ab489876a" />
+
+
+
+
+
+
+
+
