@@ -313,23 +313,25 @@ npm run dev
 
 ### 系统截图
 1.Rag题库准备,导入面试题目并向量化
-<img width="1910" height="925" alt="2 向量化" src="https://github.com/user-attachments/assets/29b6dc4e-23ef-43ce-9fab-62fd88c5a0a6" />
-
 <img width="1910" height="925" alt="1 导入题目" src="https://github.com/user-attachments/assets/e3625ef8-4f79-4300-8848-9b37d51b41e0" />
 
-2.Rag知识库准备,上传知识文档并向量化
-<img width="1910" height="925" alt="4 知识库上传与向量化" src="https://github.com/user-attachments/assets/39f24e81-5c52-410d-97bd-d4c534778f03" />
+<img width="1910" height="925" alt="2 向量化" src="https://github.com/user-attachments/assets/29b6dc4e-23ef-43ce-9fab-62fd88c5a0a6" />
 
+
+
+2.Rag知识库准备,上传知识文档并向量化
 <img width="1910" height="925" alt="3 知识库" src="https://github.com/user-attachments/assets/c0582c25-a833-4107-af30-916b5a916227" />
+
+<img width="1910" height="925" alt="4 知识库上传与向量化" src="https://github.com/user-attachments/assets/39f24e81-5c52-410d-97bd-d4c534778f03" />
 
 3.岗位模板(Agent将会参考岗位模板进行岗位匹配,增强匹配效果)
 
 <img width="1910" height="925" alt="5 岗位模板" src="https://github.com/user-attachments/assets/a913c109-2f30-44b4-8001-1380329ace1e" />
 
-4.简历上传
-
-
+4.简历上传与解析
 <img width="1910" height="925" alt="6 简历上传" src="https://github.com/user-attachments/assets/7ed998f7-ccae-4805-bcb3-8f966d184d63" />
+
+<img width="1910" height="925" alt="7 简历解析" src="https://github.com/user-attachments/assets/dfc489cc-3215-489d-9549-8f44334b92c5" />
 
 
 ### 两种面试途径，一个是简历解析完毕后直接启动面试，另一个是让Agent进行岗位匹配，启动面试，针对性更强
